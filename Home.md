@@ -1,0 +1,1 @@
+The Powder Toy wiki has been moved to "PowderToy.co.uk/Wiki":http://powdertoy.co.uk/Wiki/W/Main_Page.html.
